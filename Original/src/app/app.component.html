@@ -45,6 +45,15 @@
        <li class="col-sm-1" *ngFor="let social of socialLinks" style="list-style: none;">
          <a [href]="social.url" target="_blank">
            <img [src]="social.icon" [alt]="social.name" />
+           <section class="container">
+  <div class="row">
+    <div class="col-sm-4" *ngFor="let service of services">
+      <div class="service-card"> <h3>{{ service.title }}</h3>
+        <p>{{ service.desc }}</p>
+      </div>
+    </div>
+  </div>
+</section>
          </a>
        </li>
      </ul>

@@ -96,3 +96,35 @@ footer li img {
   width: 32px;
   height: 32px;
 }
+/* The base state of the service card */
+.service-card {
+  padding: 20px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  transition: all 0.3s ease-in-out; /* This makes the movement smooth */
+  cursor: pointer;
+  background-color: #fff;
+  margin-bottom: 20px;
+}
+
+/* Hover Effect (Mouse Overlay) */
+.service-card:hover {
+  transform: translateY(-10px); /* Lifts the card up */
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1); /* Adds a soft shadow */
+  border-color: #337ab7; /* Changes border color to Bootstrap Primary */
+}
+
+/* Click Effect (Active) */
+.service-card:active {
+  transform: scale(0.95); /* Slightly shrinks the card when clicked */
+  background-color: #f9f9f9;
+}
+
+/* Make images zoom slightly on hover */
+.col-sm-6 img {
+  transition: transform 0.5s ease;
+}
+
+.col-sm-6:hover img {
+  transform: scale(1.05);
+}
