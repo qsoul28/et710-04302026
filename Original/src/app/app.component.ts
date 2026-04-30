@@ -33,3 +33,23 @@ export class AppComponent {
      { title: 'Support', desc: '24/7 technical help.' }
    ];
 }
+services = [
+     { 
+       title: 'Web Design', 
+       desc: 'Custom modern layouts.', 
+       icon: '🎨', 
+       color: '#e3f2fd' // Light blue
+     },
+     { 
+       title: 'Consulting', 
+       desc: 'Expert IT advice.', 
+       icon: '💡', 
+       color: '#f1f8e9' // Light green
+     },
+     { 
+       title: 'Support', 
+       desc: '24/7 technical help.', 
+       icon: '🛠️', 
+       color: '#fff3e0' // Light orange
+     }
+   ];
