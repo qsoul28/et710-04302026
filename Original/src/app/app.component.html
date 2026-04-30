@@ -1,47 +1,52 @@
-<!-- HEADER -->
 <header class="container">
-  <div class="row">
-    <h1 class="col-sm-8">Skillfair</h1>
-    <nav class="col-sm-4">
-      <p *ngFor="let link of navLinks">{{ link }}</p>
-    </nav>
-  </div>
+   <div class="row">
+     <h1 class="col-sm-8">Skillfair</h1>
+     <nav class="col-sm-4">
+       <p *ngFor="let link of navLinks">{{ link }}</p>
+     </nav>
+   </div>
 </header>
 
-<!-- JUMBOTRON -->
 <section class="jumbotron">
-  <div class="container">
-    <div class="row text-center">
-      <h2>Homemade Goods</h2>
-      <h3>This Year's Best</h3>
-      <a class="btn btn-primary" href="#">See all</a>
-    </div>
-  </div>
+   <div class="container">
+     <div class="row text-center">
+       <h2>Homemade Goods</h2>
+       <h3>This Year's Best</h3>
+       <a class="btn btn-primary" href="#">See all</a>
+     </div>
+   </div>
 </section>
 
-<!-- CATALOGUE GRID -->
 <section class="container">
   <div class="row">
-    <div class="col-sm-6" *ngFor="let item of catalogueItems">
-      <p>{{ item.label }}</p>
-      <img [src]="item.image" [alt]="item.label" />
+    <div class="col-sm-4" *ngFor="let service of services">
+      <h3>{{ service.title }}</h3>
+      <p>{{ service.desc }}</p>
     </div>
-  </div>
-  <div class="row text-center">
-    <a class="btn btn-secondary" href="#">View Complete Catalogue</a>
   </div>
 </section>
 
-<!-- FOOTER -->
+<section class="container">
+   <div class="row">
+     <div class="col-sm-6" *ngFor="let item of catalogueItems">
+       <p>{{ item.label }}</p>
+       <img [src]="item.image" [alt]="item.label" style="width: 100%;" />
+     </div>
+   </div>
+   <div class="row text-center">
+     <a class="btn btn-secondary" href="#">View Complete Catalogue</a>
+   </div>
+</section>
+
 <footer class="container">
-  <div class="row">
-    <p class="col-sm-4">&copy; {{ currentYear }} Skillfair</p>
-    <ul class="col-sm-8">
-      <li class="col-sm-1" *ngFor="let social of socialLinks">
-        <a [href]="social.url" target="_blank">
-          <img [src]="social.icon" [alt]="social.name" />
-        </a>
-      </li>
-    </ul>
-  </div>
+   <div class="row">
+     <p class="col-sm-4">&copy; {{ currentYear }} Skillfair</p>
+     <ul class="col-sm-8">
+       <li class="col-sm-1" *ngFor="let social of socialLinks" style="list-style: none;">
+         <a [href]="social.url" target="_blank">
+           <img [src]="social.icon" [alt]="social.name" />
+         </a>
+       </li>
+     </ul>
+   </div>
 </footer>
